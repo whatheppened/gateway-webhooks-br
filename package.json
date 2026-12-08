@@ -1,0 +1,39 @@
+{
+  "name": "gateway-webhooks-br",
+  "version": "0.1.0",
+  "description": "Normaliza webhooks de gateways de pagamento brasileiros (Hotmart, Kiwify, Ticto, Hubla, Kirvano, Cakto, PerfectPay, XPag, Stripe, Digistore24) em um formato único de venda, com UTMs.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "webhook",
+    "hotmart",
+    "kiwify",
+    "ticto",
+    "hubla",
+    "kirvano",
+    "cakto",
+    "perfectpay",
+    "stripe",
+    "brasil",
+    "utm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whatheppened/gateway-webhooks-br.git"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
